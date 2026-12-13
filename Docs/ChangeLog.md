@@ -10,6 +10,13 @@
 
 ## Change Log
 
+### v1.55.02 (Dec. 13, 2026)
+
+- Added a reusable `PlayerLocation` module for maps that opt in to displaying the player's current position
+  - Tracks player location and facing in real time
+  - Supports C_Map positioning plus world-coordinate projection from map-specific transforms
+  - Draws the arrow above map artwork and other markers
+
 ### v1.55.01 (Dec. 08, 2026)
 
 - Fixed the close button's sizing and positioning, and the lock button's alignment, for Classic clients
