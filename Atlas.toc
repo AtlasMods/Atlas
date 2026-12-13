@@ -69,6 +69,7 @@ Modules\Factions.lua
 Modules\Achievements.lua
 Modules\LFG.lua
 Core\AtlasFrame.lua
+Modules\PlayerLocation.lua
 Core\UI.lua
 Core\Config.lua
 

@@ -71,6 +71,10 @@
 ---@class AtlasDataModule : AceModule
 ---@field db AtlasDataModuleDB?
 
+---@class AtlasPlayerLocationModule : AceModule
+---@field Attach fun(self: AtlasPlayerLocationModule, mapFrame: Frame): Frame
+---@field Update fun(self: AtlasPlayerLocationModule, base: table)
+
 ---@class AtlasPopupWindowOptions
 ---@field title string
 ---@field width number?

@@ -962,6 +962,8 @@ end
 
 -- Updates the map frame content (dungeon info, texts, buttons) for an already resolved map
 function addon:UpdateMapContent(zoneID, base)
+	addon:GetModule("PlayerLocation"):Update(base)
+
 	local dungeonID         = base.DungeonID
 	local dungeonHeroicID   = base.DungeonHeroicID
 	local dungeonMythicID   = base.DungeonMythicID

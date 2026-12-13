@@ -55,7 +55,6 @@ local UI = {}
 private.UI = UI
 
 local IMAGE_PATH = "Interface\\AddOns\\Atlas\\Images\\"
-
 -- Creates an anonymous ARTWORK texture, anchored the same way the old XML
 -- <Anchor point="..."><Offset x y/></Anchor> shorthand worked (relative to parent).
 local function CreateArt(parent, file, w, h, point, x, y)
@@ -356,6 +355,7 @@ function UI.CreateAtlasFrame()
 	local mapTex = mapFrame:CreateTexture("AtlasMap", "BACKGROUND")
 	mapTex:SetSize(512, 512)
 	mapTex:SetPoint("TOPLEFT", mapFrame, "TOPLEFT", 0, 0)
+	addon:GetModule("PlayerLocation"):Attach(mapFrame)
 	f.MapFrame = mapFrame
 
 	CreateArt(f, "AtlasFrame-TopLeft", 512, 128, "TOPLEFT", 0, 0)
@@ -504,6 +504,7 @@ function UI.CreateAtlasFrameLarge()
 	mapFrame:SetSize(1002, 668)
 	mapFrame:SetPoint("TOPLEFT", f, "TOPLEFT", 17, -84)
 	CreateAtlasMapLargeTiles(mapFrame, mapFrame, 0, 0)
+	addon:GetModule("PlayerLocation"):Attach(mapFrame)
 	f.MapFrame = mapFrame
 
 	CreateArt(f, "AtlasFrameLarge-TopLeft", 512, 512, "TOPLEFT", 0, 0)
@@ -613,6 +614,7 @@ function UI.CreateAtlasFrameSmall()
 	local mapTex = mapFrame:CreateTexture("AtlasMapSmall", "BACKGROUND")
 	mapTex:SetSize(512, 512)
 	mapTex:SetPoint("TOPLEFT", mapFrame, "TOPLEFT", 0, 0)
+	addon:GetModule("PlayerLocation"):Attach(mapFrame)
 	f.MapFrame = mapFrame
 
 	CreateArt(f, "AtlasFrameSmall-TopLeft", 512, 128, "TOPLEFT", 0, 0)
