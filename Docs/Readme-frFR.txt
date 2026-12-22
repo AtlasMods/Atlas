@@ -102,7 +102,7 @@ leur propre chef de projet.
 * Dézipper l'archive dans votre répertoire World of Warcraft.
 * Votre programme de décompression doit préserver la structure des répertoires.
 * Si vous rencontrez des difficultés, venez visiter la FAQ d'Atlas :
-* http://www.atlasmod.com/phpBB3/viewtopic.php?t=3 (en anglais)
+* https://arithmandar.github.io/Atlas/ (en anglais)
 
 
 
@@ -123,10 +123,10 @@ leur propre chef de projet.
 ============
 
 Le site officiel d'Atlas est :
-http://www.atlasmod.com/
+https://arithmandar.github.io/Atlas/
 
 Pour des questions, ou un support technique, veuillez visiter le forum :
-http://www.atlasmod.com/phpBB3/
+https://github.com/arithmandar/Atlas/discussions
 
 Traduction FR par Wysiwyg et Kiria, contact via le forum 'Translations' sur 
 le site d'Atlas

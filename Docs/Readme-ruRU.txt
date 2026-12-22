@@ -64,7 +64,7 @@ Blizzard по некоторым причинам, не изготовила к�
 все пакеты/модули, каждый раз, когда появляется новая версия
 
 Пожалуйста, прочитайте ниже представленный форум для загрузки основного аддона, модулей и плагинов:
-http://www.atlasmod.com/phpBB3/viewtopic.php?t=1522
+https://github.com/arithmandar/Atlas/wiki/Atlas-Map-Packs-and-Plugins
 
 
 =====================
@@ -81,7 +81,7 @@ http://www.atlasmod.com/phpBB3/viewtopic.php?t=1522
 C:\Games\WoW\Interface\Addons\Atlas
 
 Если у вас есть какие либо проблемы по установке, обращайтесь на форум:
-http://www.atlasmod.com/phpBB3/viewtopic.php?t=3
+https://arithmandar.github.io/Atlas/
 
 
 ===========
@@ -89,10 +89,10 @@ http://www.atlasmod.com/phpBB3/viewtopic.php?t=3
 ===========
 
 Официальный сайт Атласа:
-http://www.atlasmod.com/
+https://arithmandar.github.io/Atlas/
 
 При возникновении вопросов или нужде в поддержки, пожалуйста, посетите форумы:
-http://www.atlasmod.com/phpBB3/
+https://github.com/arithmandar/Atlas/discussions
 
 
 ===========

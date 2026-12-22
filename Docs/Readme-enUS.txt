@@ -64,7 +64,7 @@ all the packages each time when there is a new release.
 
 Please read below our forum post for the core addon, modules, and plugins' 
 download path:
-http://www.atlasmod.com/phpBB3/viewtopic.php?t=1522
+https://github.com/arithmandar/Atlas/wiki/Atlas-Map-Packs-and-Plugins
 
 
 ==================
@@ -81,7 +81,7 @@ So you should have below folder after extracted:
 C:\Games\WoW\Interface\Addons\Atlas
 
 If you're having trouble, please visit the Atlas FAQ:
-http://www.atlasmod.com/phpBB3/viewtopic.php?t=3 
+https://arithmandar.github.io/Atlas/ 
 
 
 =============
@@ -89,10 +89,10 @@ http://www.atlasmod.com/phpBB3/viewtopic.php?t=3
 =============
 
 The official Atlas website is:
-http://www.atlasmod.com/
+https://arithmandar.github.io/Atlas/
 
 For questions or support, please visit the forums:
-http://www.atlasmod.com/phpBB3/
+https://github.com/arithmandar/Atlas/discussions
 
 
 ===========

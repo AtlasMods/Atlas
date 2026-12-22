@@ -35,10 +35,10 @@ Furthermore, while the built-in maps mark the locations of some major bosses,
 ========
 
 Atlas 的官方網站是:
-http://www.atlasmod.com/
+https://arithmandar.github.io/Atlas/
 
 如有疑問或是需要任何的支援，請造訪我們的論壇:
-http://www.atlasmod.com/phpBB3/
+https://github.com/arithmandar/Atlas/discussions
 
 
 ========

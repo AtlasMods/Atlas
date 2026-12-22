@@ -53,7 +53,7 @@ aktualisiert werden.
 
 Bitte schauen Sie im Forum nach den Downloadmöglichkeiten des Kernaddons,
 der Module und Plugins:
-http://www.atlasmod.com/phpBB3/viewtopic.php?t=1522
+https://github.com/arithmandar/Atlas/wiki/Atlas-Map-Packs-and-Plugins
 
 
 ================
@@ -70,7 +70,7 @@ Der folgende Ordner sollte dann entpackt worden sein:
 C:\Games\WoW\Interface\Addons\Atlas
 
 Sollten Probleme auftreten, schauen Sie in die Atlas FAQ:
-http://www.atlasmod.com/phpBB3/viewtopic.php?t=3
+https://arithmandar.github.io/Atlas/
 
 
 =============
@@ -78,10 +78,10 @@ http://www.atlasmod.com/phpBB3/viewtopic.php?t=3
 =============
 
 Die offizielle Atlas Webseite:
-http://www.atlasmod.com/
+https://arithmandar.github.io/Atlas/
 
 Für Fragen oder Unterstützung besuchen Sie bitte das Forum:
-http://www.atlasmod.com/phpBB3/
+https://github.com/arithmandar/Atlas/discussions
 
 
 ===========
