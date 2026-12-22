@@ -208,7 +208,7 @@ L["ATLAS_DEP_OK"] = "OK"
 
 L["ATLAS_INFO"] = "Atlas Information"
 
-L["ATLAS_INFO_12200"] = "Wichtiger Hinweis:\n\nDa die Addondatei stets größer wird, wurde ein Teil \nder Instanzkarten in getrennte Module verschoben.\n\nBeim Download des Addons von den bekannten Webseiten \nerhält man daher nun lediglich das Haupt-Addon mit den Kernfunktionen \nund den Instanzkarten von Cataclysm.\n\nWer alle alten Instanzkarten und alle Atlas Plugins benötigt, \nmuss diese seperat herunterladen.\n\nMehr Infos dazu gibt es im Forum:\nhttps://github.com/arithmandar/Atlas/wiki/Atlas-Map-Packs-and-Plugins"
+L["ATLAS_INFO_12200"] = "Wichtiger Hinweis:\n\nDa die Addondatei stets größer wird, wurde ein Teil \nder Instanzkarten in getrennte Module verschoben.\n\nBeim Download des Addons von den bekannten Webseiten \nerhält man daher nun lediglich das Haupt-Addon mit den Kernfunktionen \nund den Instanzkarten von Cataclysm.\n\nWer alle alten Instanzkarten und alle Atlas Plugins benötigt, \nmuss diese seperat herunterladen.\n\nMehr Infos dazu gibt es im Forum:\nhttps://atlasmods.github.io/de/map-packs/"
 
 L["ATLAS_MISSING_MODULE"] = "Atlas hat fehlende Module/Plugins erkannt.\n\nEs könnte sein, dass du veraltete Module/Plugins verwendest, die von Atlas deaktiviert wurden.\nWenn du jetzt alle aktualisiert hast, öffne deine Addonliste, um nachzusehen, ob alle aktiviert wurden.\n\nWenn du dir sicher bist, dass du diese \"fehlenden\" Module/Plugins nicht benötigst und du daher diese Meldung nicht sehen willst, kannst du die Meldung im Optionsmenü deaktivieren.\n\nListe fehlender Module/Plugins:"
 L["ATLAS_OPEN_ADDON_LIST"] = "Addon-Liste öffnen"

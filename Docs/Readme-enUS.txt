@@ -62,9 +62,9 @@ Or, those plugins and old dungeon maps won't get frequently updated, therefore,
 users who have download all the Atlas addon packages don't need to download 
 all the packages each time when there is a new release. 
 
-Please read below our forum post for the core addon, modules, and plugins' 
+Please visit our website for the core addon, modules, and plugins' 
 download path:
-https://github.com/arithmandar/Atlas/wiki/Atlas-Map-Packs-and-Plugins
+https://atlasmods.github.io/map-packs/
 
 
 ==================
