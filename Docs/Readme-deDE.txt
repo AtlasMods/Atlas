@@ -51,9 +51,9 @@ nicht mehr herunterladen. Da Änderungen meistens nur an den aktuellen Karten
 vorgenommen werden, müssen die "alten" Pakete darüber hinaus nicht jedes Mal
 aktualisiert werden. 
 
-Bitte schauen Sie im Forum nach den Downloadmöglichkeiten des Kernaddons,
+Bitte schauen Sie auf unserer Website nach den Downloadmöglichkeiten des Kernaddons,
 der Module und Plugins:
-https://github.com/arithmandar/Atlas/wiki/Atlas-Map-Packs-and-Plugins
+https://atlasmods.github.io/de/map-packs/
 
 
 ================

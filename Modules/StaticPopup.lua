@@ -64,7 +64,20 @@ local pairs, ipairs, type, tinsert, tconcat = pairs, ipairs, type, table.insert,
 local Popup = addon:NewModule("StaticPopup")
 ---@cast Popup AtlasPopupModule
 
-local MAP_PACK_GUIDE_URL = "https://github.com/arithmandar/Atlas/wiki/Atlas-Map-Packs-and-Plugins"
+-- The website has one folder per language; English is at the root.
+local WEBSITE_LANGUAGE_PATHS = {
+	deDE = "de/",
+	esES = "es/",
+	esMX = "es-mx/",
+	frFR = "fr/",
+	itIT = "it/",
+	koKR = "ko/",
+	ptBR = "pt-br/",
+	ruRU = "ru/",
+	zhCN = "zh-cn/",
+	zhTW = "zh-tw/",
+}
+local MAP_PACK_GUIDE_URL = "https://atlasmods.github.io/"..(WEBSITE_LANGUAGE_PATHS[_G.GetLocale()] or "").."map-packs/"
 local LIST_COLOR = "|cff6666ff"
 
 -- ----------------------------------------------------------------------------
