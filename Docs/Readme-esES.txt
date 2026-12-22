@@ -43,7 +43,7 @@ información sobre las misiones de mazmorra o mapas de las ciudades.
 =============
 
 La página web oficial de Atlas es:
-https://arithmandar.github.io/Atlas/
+https://atlasmods.github.io/
 
 Para preguntas o soporte, por favor visitar los foros (en inglés):
 https://github.com/arithmandar/Atlas/discussions

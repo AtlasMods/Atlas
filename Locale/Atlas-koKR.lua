@@ -203,8 +203,8 @@ L["ATLAS_DEP_OK"] = "확인"
 
 L["ATLAS_INFO"] = "Atlas 정보"
 
-L["ATLAS_INFO_12200"] = "중요 공지:\n\n애드온 파일의 크기가 증가함에 따라, 던전 지도 및 내부 플러그인을 별도의 애드온 패키지로 옮겼습니다.\n\n유명 게임 웹사이트에서 애드온을 다운로드 받으신 분들은\nAtlas의 핵심 기능과 WoW의 가장 최근 확장팩 지도만을 포함하고 있는 코어 애드온 만을 받으셨을 수 있습니다.\n\n만약 옛 확장팩의 지도 또는 Atlas의 모든 플러그인을 사용하고 싶으신 분들은 별도의 애드온을 설치하셔야 합니다.\n\n어디서 받는지 확인하시려면 다음 웹페이지를 확인하시거나:\n|cff6666ffhttps://github.com/arithmandar/Atlas/wiki/Atlas-Map-Packs-and-Plugins|cffffffff\n\nAtlas 홈페이지를 방문하십시요:\n|cff6666ffhttps://arithmandar.github.io/Atlas/|cffffffff"
-L["ATLAS_INFO_12201"] = "[Wow 5.0에서 추가된 새로운 시나리오 지도를 제공하기 위해, 새로운 플러그인 - |cff6666ffAtlas Scenarios|cffffffff 를 제작하였습니다.\n\nAtlas 홈페이지에서 더 자세한 사항을 확인하시고, 플러그인을 따로 다운로드 / 설치 하는것을 잊지 마십시오.\n|cff6666ffhttps://arithmandar.github.io/Atlas/|cffffffff"
+L["ATLAS_INFO_12200"] = "중요 공지:\n\n애드온 파일의 크기가 증가함에 따라, 던전 지도 및 내부 플러그인을 별도의 애드온 패키지로 옮겼습니다.\n\n유명 게임 웹사이트에서 애드온을 다운로드 받으신 분들은\nAtlas의 핵심 기능과 WoW의 가장 최근 확장팩 지도만을 포함하고 있는 코어 애드온 만을 받으셨을 수 있습니다.\n\n만약 옛 확장팩의 지도 또는 Atlas의 모든 플러그인을 사용하고 싶으신 분들은 별도의 애드온을 설치하셔야 합니다.\n\n어디서 받는지 확인하시려면 다음 웹페이지를 확인하시거나:\n|cff6666ffhttps://github.com/arithmandar/Atlas/wiki/Atlas-Map-Packs-and-Plugins|cffffffff\n\nAtlas 홈페이지를 방문하십시요:\n|cff6666ffhttps://atlasmods.github.io/|cffffffff"
+L["ATLAS_INFO_12201"] = "[Wow 5.0에서 추가된 새로운 시나리오 지도를 제공하기 위해, 새로운 플러그인 - |cff6666ffAtlas Scenarios|cffffffff 를 제작하였습니다.\n\nAtlas 홈페이지에서 더 자세한 사항을 확인하시고, 플러그인을 따로 다운로드 / 설치 하는것을 잊지 마십시오.\n|cff6666ffhttps://atlasmods.github.io/|cffffffff"
 
 L["ATLAS_MISSING_MODULE"] = "Atlas가 일부 빠진 모듈 / 플러그인을 감지했습니다.  \n\nAtlas에 의해 중지된 오래된 모듈 / 플러그인일 수 있습니다. \n막 최신 버전을 모두 설치한 경우, 모두 활성화되어 있는지 확인하기 위해 애드온 목록으로 이동하세요. \n\n이런 \"빠진\" 모듈 / 플러그인이 필요하지 않고 이 메시지를 다시 보고싶지 않은 경우, 알림을 중지하기 위해 옵션 패널로 이동할 수 있습니다. \n\n빠진 모듈 / 플러그인 목록:"
 L["ATLAS_OPEN_ADDON_LIST"] = "애드온 목록 열기"

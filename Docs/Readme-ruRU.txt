@@ -81,7 +81,7 @@ https://github.com/arithmandar/Atlas/wiki/Atlas-Map-Packs-and-Plugins
 C:\Games\WoW\Interface\Addons\Atlas
 
 Если у вас есть какие либо проблемы по установке, обращайтесь на форум:
-https://arithmandar.github.io/Atlas/
+https://atlasmods.github.io/
 
 
 ===========
@@ -89,7 +89,7 @@ https://arithmandar.github.io/Atlas/
 ===========
 
 Официальный сайт Атласа:
-https://arithmandar.github.io/Atlas/
+https://atlasmods.github.io/
 
 При возникновении вопросов или нужде в поддержки, пожалуйста, посетите форумы:
 https://github.com/arithmandar/Atlas/discussions

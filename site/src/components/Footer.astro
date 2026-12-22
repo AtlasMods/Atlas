@@ -1,9 +1,0 @@
----
-import Default from '@astrojs/starlight/components/Footer.astro';
-import { getStrings } from '../data';
-
-const { t } = getStrings(Astro.locals.starlightRoute.locale);
----
-
-<Default />
-<p class="legal">{t.legal}</p>
