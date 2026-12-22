@@ -126,7 +126,7 @@ Le site officiel d'Atlas est :
 https://atlasmods.github.io/
 
 Pour des questions, ou un support technique, veuillez visiter le forum :
-https://github.com/arithmandar/Atlas/discussions
+https://github.com/AtlasMods/Atlas/discussions
 
 Traduction FR par Wysiwyg et Kiria, contact via le forum 'Translations' sur 
 le site d'Atlas

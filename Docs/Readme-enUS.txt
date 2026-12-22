@@ -92,7 +92,7 @@ The official Atlas website is:
 https://atlasmods.github.io/
 
 For questions or support, please visit the forums:
-https://github.com/arithmandar/Atlas/discussions
+https://github.com/AtlasMods/Atlas/discussions
 
 
 ===========

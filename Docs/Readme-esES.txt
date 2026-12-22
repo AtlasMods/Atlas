@@ -46,7 +46,7 @@ La página web oficial de Atlas es:
 https://atlasmods.github.io/
 
 Para preguntas o soporte, por favor visitar los foros (en inglés):
-https://github.com/arithmandar/Atlas/discussions
+https://github.com/AtlasMods/Atlas/discussions
 
 ============
 = Contacto =
