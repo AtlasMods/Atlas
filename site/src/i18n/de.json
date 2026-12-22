@@ -1,0 +1,30 @@
+{
+	"title": "Kenne den Dungeon vor dem ersten Pull.",
+	"lead": "Atlas bringt detaillierte, nummerierte Karten der Dungeons und Schlachtzüge von World of Warcraft direkt ins Spiel. Öffne es, wähle eine Karte und sieh, wo Bosse, Portale und Ausgänge sind.",
+	"get": "Atlas auf CurseForge holen",
+	"start": "So richtest du es ein",
+	"hint": "Wähle einen Eintrag, um ihn auf der Karte zu finden.",
+	"alt": "Atlas-Karte von Uldaman mit Nummern für Bosse und Buchstaben für Eingänge",
+	"twoTitle": "Atlas braucht mindestens ein Kartenpaket",
+	"two": "Atlas ist der Kartenbrowser und enthält selbst keine Karten. Installiere es zusammen mit den gewünschten Kartenpaketen. Jedes davon lässt sich einzeln aktualisieren.",
+	"one": "Atlas installieren",
+	"pick": "Kartenpakete hinzufügen",
+	"packs": "Dungeons und Schlachtzüge",
+	"plugins": "Weitere Karten",
+	"versions": "Derselbe Atlas-Download funktioniert mit Retail, WoW Forever, Mists of Pandaria Classic, Burning Crusade Classic und Classic Era. Bei den Kartenpaketen ist das unterschiedlich. Prüfe deshalb auf jeder Downloadseite die Spielversion.",
+	"which": "Hilfe bei der Auswahl",
+	"gallery": "Eher Satellitenbild als Skizze",
+	"galleryText": "Viele Atlas-Karten beruhen auf den Minikartenbildern des Spiels. Räume und Gänge sehen deshalb so aus, wie du sie beim Durchlaufen erlebst.",
+	"giveTitle": "Atlas unterstützen",
+	"give": "Atlas ist für alle kostenlos. Wenn es dir hilft und du etwas zurückgeben möchtest, kannst du Ariths Arbeit an seinen Addons unterstützen.",
+	"giveLink": "Arith auf Patreon unterstützen",
+	"givePaypal": "Über PayPal spenden",
+	"legal": "Atlas ist ein kostenloses Fan-Addon und steht in keiner Verbindung zu Blizzard Entertainment. World of Warcraft und Warcraft sind Marken oder eingetragene Marken von Blizzard Entertainment, Inc. in den USA und/oder anderen Ländern.",
+	"pluginNotes": [
+		"Karten der Klassenordenshallen aus Legion",
+		"Karten der Schlachtfelder",
+		"Wo die Dungeoneingänge liegen",
+		"Schlachtzugskämpfe im Freien",
+		"Flugrouten und andere Reisewege"
+	]
+}

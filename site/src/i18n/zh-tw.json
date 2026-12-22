@@ -1,0 +1,30 @@
+{
+	"title": "開打之前，|先看懂副本。",
+	"lead": "Atlas 把魔獸世界的地城與團隊副本地圖放進遊戲裡，每張都有詳細編號。打開、選張地圖，首領、傳送門和出口在哪裡一目了然。",
+	"get": "到 CurseForge 下載 Atlas",
+	"start": "安裝教學",
+	"hint": "點選項目，就會在地圖上標出位置。",
+	"alt": "Atlas 的奧達曼地圖，以數字標示首領、以字母標示入口",
+	"twoTitle": "Atlas 要搭配|至少一個地圖包",
+	"two": "Atlas 本身是地圖瀏覽器，不含地圖。請連同您要的地圖包一起安裝，之後也能各自更新。",
+	"one": "安裝 Atlas",
+	"pick": "加上您要的地圖包",
+	"packs": "地城與團隊副本",
+	"plugins": "其他地圖",
+	"versions": "同一個 Atlas 就能用在正式服、WoW Forever、潘達利亞之謎經典版、燃燒的遠征經典版與經典時期。各地圖包支援的版本不同，請在下載頁面確認。",
+	"which": "不知道選哪個？",
+	"gallery": "像衛星照片，|不只是示意圖",
+	"galleryText": "許多 Atlas 地圖取材自遊戲內建的小地圖影像，房間和通道的樣子，就跟您走進去時看到的一樣。",
+	"giveTitle": "贊助 Atlas",
+	"give": "Atlas 對所有人免費。如果它對您有幫助，也想給點支持，歡迎贊助 Arith 的插件開發。",
+	"giveLink": "到 Patreon 贊助 Arith",
+	"givePaypal": "用 PayPal 贊助",
+	"legal": "Atlas 是玩家製作的免費插件，與 Blizzard Entertainment 無隸屬或贊助關係。World of Warcraft 與 Warcraft 為 Blizzard Entertainment, Inc. 在美國及／或其他國家的商標或註冊商標。",
+	"pluginNotes": [
+		"《軍臨天下》的職業大廳地圖",
+		"戰場地圖",
+		"各地城入口的位置",
+		"戶外團隊戰鬥",
+		"飛行路線與其他交通路線"
+	]
+}
