@@ -92,7 +92,7 @@ https://atlasmods.github.io/
 https://atlasmods.github.io/
 
 При возникновении вопросов или нужде в поддержки, пожалуйста, посетите форумы:
-https://github.com/arithmandar/Atlas/discussions
+https://github.com/AtlasMods/Atlas/discussions
 
 
 ===========

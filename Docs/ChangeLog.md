@@ -19,6 +19,7 @@
 - Readme and localization files: replaced the links to the old atlasmod.com website and forum, which are no longer in use
 - Added a link to the new Atlas website, https://atlasmods.github.io/, to the Readme and CurseForge description
 - The map pack guide now links to the Atlas website instead of the GitHub wiki, in the player's language
+- Readme: updated the GitHub links, as the Atlas repositories have moved to https://github.com/AtlasMods
 
 ### v1.55.02 (Dec. 13, 2026)
 

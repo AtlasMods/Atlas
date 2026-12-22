@@ -117,7 +117,7 @@ https://atlasmods.github.io/
 = 联系方式 =
 ============
 
-https://github.com/arithmandar/Atlas/discussions
+https://github.com/AtlasMods/Atlas/discussions
 
 
 

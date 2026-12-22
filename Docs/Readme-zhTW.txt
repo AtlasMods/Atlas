@@ -38,7 +38,7 @@ Atlas 的官方網站是:
 https://atlasmods.github.io/
 
 如有疑問或是需要任何的支援，請造訪我們的論壇:
-https://github.com/arithmandar/Atlas/discussions
+https://github.com/AtlasMods/Atlas/discussions
 
 
 ========

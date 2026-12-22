@@ -164,7 +164,7 @@ maintainers.
 
 ## Support and Contributions
 
-Please report bugs, enhancement suggestions or question via [GitHub Issue](https://github.com/arithmandar/Atlas/issues) page, or CurseForge comments.
+Please report bugs, enhancement suggestions or question via [GitHub Issue](https://github.com/AtlasMods/Atlas/issues) page, or CurseForge comments.
 
 For bug reports, include:
 
