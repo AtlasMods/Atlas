@@ -8,6 +8,8 @@ Use Atlas to explore dungeon layouts, locate bosses and important points of inte
 **Important:** This download contains the Atlas core addon. Maps are provided by separate modules and plugins. 
 Install Atlas together with at least one map module or plugin for the content you want to browse.
 
+For installation help, guides, and troubleshooting, visit the [Atlas website](https://atlasmods.github.io/).
+
 ### A Different View of Warcraft
 
 Atlas was originally created by **Daniel Gilbert**, with contributions from artists, map creators, translators, and the wider WoW community, 
