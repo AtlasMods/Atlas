@@ -16,6 +16,7 @@
 - The license is now stated consistently as GPL version 2 or any later version (GPL-2.0-or-later)
 - Removed the GPL text files from the `Docs` folder
 - Readme: clarified that free distribution is required by Blizzard's add-on policy, not by the license
+- Readme and localization files: replaced the links to the old atlasmod.com website and forum, which are no longer in use
 
 ### v1.55.02 (Dec. 13, 2026)
 

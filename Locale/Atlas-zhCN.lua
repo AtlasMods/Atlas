@@ -202,8 +202,8 @@ L["ATLAS_DEP_OK"] = "确定"
 
 L["ATLAS_INFO"] = "Atlas 信息"
 
-L["ATLAS_INFO_12200"] = "重要提示：\n\n由于增加插件文件大小的关注，我们\n移出部分地下城地图和内置插件到单\n独模块。\n\n用户可以从各大知名的游戏站点下载\n我们的插件可能只包含了 Atlas 核心\n功能以及大灾变地图。　　　　　　\n\n用户如果想下载全部旧地下城地图和\n全部我们制作的 Atlas 其他模块需要\n单独下载。\n\n阅读更多信息在下面的论坛主题：\nhttp://www.atlasmod.com/phpBB3/viewtopic.php?t=1522"
-L["ATLAS_INFO_12201"] = "我们最近新增了一个新的 Atlas 插件 - |cff6666ffAtlas 情景战役|cffffffff，用以提供 WoW 5.0 \n起新增的情景战役的地图。\n\n请详见我们的网站以取得更详细的信息，并请记得分别下载并安装此插件。\n|cff6666ffhttp://www.atlasmod.com/|cffffffff"
+L["ATLAS_INFO_12200"] = "重要提示：\n\n由于增加插件文件大小的关注，我们\n移出部分地下城地图和内置插件到单\n独模块。\n\n用户可以从各大知名的游戏站点下载\n我们的插件可能只包含了 Atlas 核心\n功能以及大灾变地图。　　　　　　\n\n用户如果想下载全部旧地下城地图和\n全部我们制作的 Atlas 其他模块需要\n单独下载。\n\n阅读更多信息在下面的论坛主题：\nhttps://github.com/arithmandar/Atlas/wiki/Atlas-Map-Packs-and-Plugins"
+L["ATLAS_INFO_12201"] = "我们最近新增了一个新的 Atlas 插件 - |cff6666ffAtlas 情景战役|cffffffff，用以提供 WoW 5.0 \n起新增的情景战役的地图。\n\n请详见我们的网站以取得更详细的信息，并请记得分别下载并安装此插件。\n|cff6666ffhttps://arithmandar.github.io/Atlas/|cffffffff"
 
 L["ATLAS_MISSING_MODULE"] = "Atlas 已侦测到遗失的模块/插件："
 L["ATLAS_OPEN_ADDON_LIST"] = "打开插件列表"
