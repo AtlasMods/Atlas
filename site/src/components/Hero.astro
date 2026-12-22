@@ -5,12 +5,9 @@ import maraudon from '../assets/maps/maraudon.png';
 import karazhan from '../assets/maps/karazhan.png';
 import icecrown from '../assets/maps/icecrown-citadel.png';
 import flight from '../assets/maps/transportation.png';
-import { CF, legend, modules, plugins, ui, type Lang } from '../data';
+import { ATLAS_URL, PATREON_URL, getStrings } from '../data';
 
-const zhPage = Astro.locals.starlightRoute.locale === 'zh-tw';
-const lang: Lang = zhPage ? 'zh' : 'en';
-const t = ui[lang];
-const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${zhPage ? 'zh-tw/' : ''}`;
+const { t, n, root, legend, modules, plugins } = getStrings(Astro.locals.starlightRoute.locale);
 const phrases = (s: string) => s.split('|');
 const shots = [maraudon, karazhan, icecrown, flight];
 ---
@@ -21,7 +18,7 @@ const shots = [maraudon, karazhan, icecrown, flight];
 			<h1 id="_top" data-page-title>{phrases(t.title).map((s) => <span class="phrase">{s}</span>)}</h1>
 			<p class="lead">{t.lead}</p>
 			<p class="actions">
-				<a class="btn" href={`${CF}atlas`}>{t.get}</a>
+				<a class="btn" href={ATLAS_URL}>{t.get}</a>
 				<a class="quiet" href={`${root}getting-started/`}>{t.start}</a>
 			</p>
 		</div>
@@ -31,13 +28,13 @@ const shots = [maraudon, karazhan, icecrown, flight];
 				<span class="ring" hidden></span>
 			</div>
 			<div class="legend">
-				<p class="zone"><strong>{t.map}</strong><span>{t.zone}</span></p>
+				<p class="zone"><strong>{n.map}</strong><span>{n.zone}</span></p>
 				<ol>
 					{legend.map((m) => (
 						<li>
 							<button type="button" aria-pressed="false" data-x={m.x} data-y={m.y}>
-								<span class:list={['num', { exit: m.exit }]}>{m.id}</span>
-								{m[lang]}
+								<span class:list={['num', { exit: /[A-Z]/.test(m.id) }]}>{m.id}</span>
+								{m.name}
 							</button>
 						</li>
 					))}
@@ -57,14 +54,14 @@ const shots = [maraudon, karazhan, icecrown, flight];
 		<ol class="steps">
 			<li>
 				<h3>{t.one}</h3>
-				<p class="chips"><a href={`${CF}atlas`}>Atlas</a></p>
+				<p class="chips"><a href={ATLAS_URL}>Atlas</a></p>
 			</li>
 			<li>
 				<h3>{t.pick}</h3>
 				<h4>{t.packs}</h4>
-				<p class="chips">{modules.map((m) => <a href={CF + m.slug}>{m[lang]}</a>)}</p>
+				<p class="chips">{modules.map((m) => <a href={m.href}>{m.name}</a>)}</p>
 				<h4>{t.plugins}</h4>
-				<p class="chips">{plugins.map((m) => <a href={CF + m.slug}>{m[lang]}</a>)}</p>
+				<p class="chips">{plugins.map((m) => <a href={m.href}>{m.name}</a>)}</p>
 			</li>
 		</ol>
 	</section>
@@ -76,10 +73,16 @@ const shots = [maraudon, karazhan, icecrown, flight];
 			{shots.map((s, i) => (
 				<figure>
 					<Image src={s} alt="" width={512} height={512} />
-					<figcaption>{t.shots[i]}</figcaption>
+					<figcaption>{n.shots[i]}</figcaption>
 				</figure>
 			))}
 		</div>
+	</section>
+
+	<section class="give" aria-labelledby="give">
+		<h2 id="give">{t.giveTitle}</h2>
+		<p>{t.give}</p>
+		<p><a href={PATREON_URL}>{t.giveLink}</a></p>
 	</section>
 </div>
 

@@ -1,12 +1,9 @@
 ---
 import Default from '@astrojs/starlight/components/Footer.astro';
+import { getStrings } from '../data';
 
-const zh = Astro.locals.starlightRoute.locale === 'zh-tw';
+const { t } = getStrings(Astro.locals.starlightRoute.locale);
 ---
 
 <Default />
-<p class="legal">
-	{zh
-		? 'Atlas 是玩家製作的免費插件，與 Blizzard Entertainment 無隸屬或贊助關係。World of Warcraft 與 Warcraft 為 Blizzard Entertainment, Inc. 在美國及／或其他國家的商標或註冊商標。'
-		: 'Atlas is a free, fan-made addon. It is not affiliated with or endorsed by Blizzard Entertainment. World of Warcraft and Warcraft are trademarks or registered trademarks of Blizzard Entertainment, Inc., in the U.S. and/or other countries.'}
-</p>
+<p class="legal">{t.legal}</p>

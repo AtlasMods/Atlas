@@ -1,0 +1,508 @@
+{
+	"en": {
+		"map": "Uldaman",
+		"zone": "Badlands",
+		"legend": [
+			"Entrance (Front)",
+			"Entrance (Back)",
+			"Baelog",
+			"Remains of a Paladin",
+			"Revelosh",
+			"Ironaya",
+			"Obsidian Sentinel",
+			"Annora",
+			"Ancient Stone Keeper",
+			"Galgann Firehammer",
+			"Grimlok",
+			"Archaedas",
+			"The Discs of Norgannon"
+		],
+		"modules": [
+			"Kalimdor & Eastern Kingdoms",
+			"Burning Crusade",
+			"Wrath of the Lich King",
+			"Cataclysm",
+			"Mists of Pandaria",
+			"Warlords of Draenor",
+			"Legion",
+			"Battle for Azeroth",
+			"Shadowlands",
+			"Dragonflight",
+			"The War Within",
+			"Midnight"
+		],
+		"plugins": [
+			"Class Order Halls",
+			"Battlegrounds",
+			"Dungeon Locations",
+			"Outdoor Raids",
+			"Transportation"
+		],
+		"shots": [
+			"Maraudon",
+			"Karazhan",
+			"Icecrown Citadel",
+			"Northrend flight paths"
+		]
+	},
+	"de": {
+		"map": "Uldaman",
+		"zone": "Ödland",
+		"legend": [
+			"Eingang (vorne)",
+			"Eingang (hinten)",
+			"Baelog",
+			"Überreste eines Paladins",
+			"Revelosh",
+			"Ironaya",
+			"Obsidianschildwache",
+			"Annora",
+			"Uralter Steinbewahrer",
+			"Galgann Feuerhammer",
+			"Grimlok",
+			"Archaedas",
+			"Die Scheiben von Norgannon"
+		],
+		"modules": [
+			"Kalimdor & Östliche Königreiche",
+			"The Burning Crusade",
+			"Wrath of the Lich King",
+			"Cataclysm",
+			"Mists of Pandaria",
+			"Warlords of Draenor",
+			"Legion",
+			"Schlacht um Azeroth",
+			"Shadowlands",
+			"Dragonflight",
+			"The War Within",
+			"Midnight"
+		],
+		"plugins": [
+			"Klassenordenshallen",
+			"Schlachtfelder",
+			"Dungeonstandorte",
+			"Freiluft-Schlachtzüge",
+			"Transport"
+		],
+		"shots": [
+			"Maraudon",
+			"Karazhan",
+			"Eiskronenzitadelle",
+			"Flugrouten in Nordend"
+		]
+	},
+	"es": {
+		"map": "Uldaman",
+		"zone": "Tierras Inhóspitas",
+		"legend": [
+			"Entrada principal",
+			"Entrada trasera",
+			"Baelog",
+			"Restos de un paladín",
+			"Revelosh",
+			"Hierraya",
+			"Centinela Obsidiano",
+			"Annora",
+			"Vigilante pétreo anciano",
+			"Galgann Flamartillo",
+			"Grimlok",
+			"Archaedas",
+			"Los Discos de Norgannon"
+		],
+		"modules": [
+			"Kalimdor y los Reinos del Este",
+			"The Burning Crusade",
+			"Wrath of the Lich King",
+			"Cataclysm",
+			"Mists of Pandaria",
+			"Warlords of Draenor",
+			"Legion",
+			"Battle for Azeroth",
+			"Shadowlands",
+			"Dragonflight",
+			"The War Within",
+			"Midnight"
+		],
+		"plugins": [
+			"Sedes de clase",
+			"Campos de batalla",
+			"Ubicaciones de mazmorras",
+			"Bandas de mundo",
+			"Transporte"
+		],
+		"shots": [
+			"Maraudon",
+			"Karazhan",
+			"Ciudadela de la Corona de Hielo",
+			"Rutas de vuelo de Rasganorte"
+		]
+	},
+	"es-mx": {
+		"map": "Uldaman",
+		"zone": "Tierras Inhóspitas",
+		"legend": [
+			"Entrada principal",
+			"Entrada trasera",
+			"Baelog",
+			"Restos de un paladín",
+			"Revelosh",
+			"Hierraya",
+			"Centinela obsidiana",
+			"Annora",
+			"Vigilante de piedra anciano",
+			"Galgann Flamartillo",
+			"Grimlok",
+			"Archaedas",
+			"Los Discos de Norgannon"
+		],
+		"modules": [
+			"Kalimdor y los Reinos del Este",
+			"The Burning Crusade",
+			"Wrath of the Lich King",
+			"Cataclysm",
+			"Mists of Pandaria",
+			"Warlords of Draenor",
+			"Legion",
+			"Battle for Azeroth",
+			"Shadowlands",
+			"Dragonflight",
+			"The War Within",
+			"Midnight"
+		],
+		"plugins": [
+			"Sedes de clase",
+			"Campos de batalla",
+			"Ubicaciones de mazmorras",
+			"Bandas de mundo",
+			"Transporte"
+		],
+		"shots": [
+			"Maraudon",
+			"Karazhan",
+			"Ciudadela de la Corona de Hielo",
+			"Rutas de vuelo de Rasganorte"
+		]
+	},
+	"fr": {
+		"map": "Uldaman",
+		"zone": "Terres Ingrates",
+		"legend": [
+			"Entrée principale",
+			"Entrée arrière",
+			"Baelog",
+			"Restes d’un paladin",
+			"Revelosh",
+			"Ironaya",
+			"Sentinelle d'obsidienne",
+			"Annora",
+			"Ancien Gardien des pierres",
+			"Galgann Martel-de-feu",
+			"Grimlok",
+			"Archaedas",
+			"Les Disques de Norgannon"
+		],
+		"modules": [
+			"Kalimdor et royaumes de l’Est",
+			"The Burning Crusade",
+			"Wrath of the Lich King",
+			"Cataclysm",
+			"Mists of Pandaria",
+			"Warlords of Draenor",
+			"Legion",
+			"Battle for Azeroth",
+			"Shadowlands",
+			"Dragonflight",
+			"The War Within",
+			"Midnight"
+		],
+		"plugins": [
+			"Domaines de classe",
+			"Champs de bataille",
+			"Emplacements des donjons",
+			"Raids en extérieur",
+			"Transport"
+		],
+		"shots": [
+			"Maraudon",
+			"Karazhan",
+			"Citadelle de la Couronne de glace",
+			"Trajets aériens : Norfendre"
+		]
+	},
+	"it": {
+		"map": "Uldaman",
+		"zone": "Maleterre",
+		"legend": [
+			"Ingresso principale",
+			"Ingresso posteriore",
+			"Baelog",
+			"Resti di un paladino",
+			"Revelosh",
+			"Ferreya",
+			"Sentinella di Ossidiana",
+			"Annora",
+			"Protettore Antico della Pietra",
+			"Galgann Ardimartello",
+			"Tetrok",
+			"Archaedas",
+			"I Dischi di Norgannon"
+		],
+		"modules": [
+			"Kalimdor e Regni Orientali",
+			"The Burning Crusade",
+			"Wrath of the Lich King",
+			"Cataclysm",
+			"Mists of Pandaria",
+			"Warlords of Draenor",
+			"Legion",
+			"Battle for Azeroth",
+			"Shadowlands",
+			"Dragonflight",
+			"The War Within",
+			"Midnight"
+		],
+		"plugins": [
+			"Enclavi di classe",
+			"Campi di battaglia",
+			"Ubicazioni delle spedizioni",
+			"Incursioni all'aperto",
+			"Trasporti"
+		],
+		"shots": [
+			"Maraudon",
+			"Karazhan",
+			"Rocca della Corona di Ghiaccio",
+			"Rotte di volo: Nordania"
+		]
+	},
+	"ko": {
+		"map": "울다만",
+		"zone": "황야의 땅",
+		"legend": [
+			"입구 (앞쪽)",
+			"입구 (뒤쪽)",
+			"밸로그",
+			"성기사의 유해",
+			"레벨로쉬",
+			"아이로나야",
+			"흑요석 파수꾼",
+			"안노라",
+			"고대 바위 문지기",
+			"갈간 파이어해머",
+			"그림로크",
+			"아카에다스",
+			"노르간논의 원반"
+		],
+		"modules": [
+			"칼림도어 및 동부 왕국",
+			"불타는 성전",
+			"리치 왕의 분노",
+			"대격변",
+			"판다리아의 안개",
+			"드레노어의 전쟁군주",
+			"군단",
+			"격전의 아제로스",
+			"어둠땅",
+			"용군단",
+			"내부 전쟁",
+			"한밤"
+		],
+		"plugins": [
+			"직업 전당",
+			"전장",
+			"던전 위치",
+			"야외 공격대",
+			"교통"
+		],
+		"shots": [
+			"마라우돈",
+			"카라잔",
+			"얼음왕관 성채",
+			"노스렌드 비행 경로"
+		]
+	},
+	"pt-br": {
+		"map": "Uldaman",
+		"zone": "Ermos",
+		"legend": [
+			"Entrada principal",
+			"Entrada dos fundos",
+			"Baelog",
+			"Restos Mortais de um Paladino",
+			"Revelosh",
+			"Ferronaya",
+			"Sentinela de Obsidiana",
+			"Annora",
+			"Antigo Protetor de Pedra",
+			"Galnann Martelígneo",
+			"Grimlok",
+			"Arkhaedas",
+			"Os Discos de Norgannon"
+		],
+		"modules": [
+			"Kalimdor e Reinos do Leste",
+			"The Burning Crusade",
+			"Wrath of the Lich King",
+			"Cataclysm",
+			"Mists of Pandaria",
+			"Warlords of Draenor",
+			"Legion",
+			"Battle for Azeroth",
+			"Shadowlands",
+			"Dragonflight",
+			"The War Within",
+			"Midnight"
+		],
+		"plugins": [
+			"Sedes de classe",
+			"Campos de batalha",
+			"Localização de masmorras",
+			"Raides ao ar livre",
+			"Transporte"
+		],
+		"shots": [
+			"Maraudon",
+			"Karazhan",
+			"Cidadela da Coroa de Gelo",
+			"Rotas de voo de Nortúndria"
+		]
+	},
+	"ru": {
+		"map": "Ульдаман",
+		"zone": "Бесплодные земли",
+		"legend": [
+			"Главный вход",
+			"Задний вход",
+			"Бейлог",
+			"Останки паладина",
+			"Ревелош",
+			"Иронайя",
+			"Обсидиановый часовой",
+			"Аннора",
+			"Древний Хранитель Камня",
+			"Галганн Огнемолот",
+			"Гримлок",
+			"Аркедас",
+			"Диски Норганнона"
+		],
+		"modules": [
+			"Калимдор и Восточные королевства",
+			"Пылающий поход",
+			"Wrath of the Lich King",
+			"Катаклизм",
+			"Туманы Пандарии",
+			"Warlords of Draenor",
+			"Legion",
+			"Битва за Азерот",
+			"Темные Земли",
+			"Dragonflight",
+			"The War Within",
+			"Midnight"
+		],
+		"plugins": [
+			"Оплоты классов",
+			"Поля боя",
+			"Расположение подземелий",
+			"Рейды в открытом мире",
+			"Транспорт"
+		],
+		"shots": [
+			"Мародон",
+			"Каражан",
+			"Цитадель Ледяной Короны",
+			"Маршруты полётов: Нордскол"
+		]
+	},
+	"zh-cn": {
+		"map": "奥达曼",
+		"zone": "荒芜之地",
+		"legend": [
+			"入口（前门）",
+			"入口（后门）",
+			"巴尔洛戈",
+			"圣骑士的遗体",
+			"鲁维罗什",
+			"艾隆纳亚",
+			"黑曜石哨兵",
+			"安诺拉",
+			"古代的石头看守者",
+			"加加恩·火锤",
+			"格瑞姆洛克",
+			"阿扎达斯",
+			"诺甘农圆盘"
+		],
+		"modules": [
+			"卡利姆多与东部王国",
+			"燃烧的远征",
+			"巫妖王之怒",
+			"大地的裂变",
+			"熊猫人之谜",
+			"德拉诺之王",
+			"军团再临",
+			"争霸艾泽拉斯",
+			"暗影国度",
+			"巨龙时代",
+			"地心之战",
+			"至暗之夜"
+		],
+		"plugins": [
+			"职业大厅",
+			"战场",
+			"地下城位置",
+			"野外团队",
+			"交通"
+		],
+		"shots": [
+			"玛拉顿",
+			"卡拉赞",
+			"冰冠堡垒",
+			"诺森德飞行路线"
+		]
+	},
+	"zh-tw": {
+		"map": "奧達曼",
+		"zone": "荒蕪之地",
+		"legend": [
+			"入口（前方）",
+			"入口（後方）",
+			"巴爾洛戈",
+			"聖騎士的遺體",
+			"魯維羅什",
+			"艾隆納亞",
+			"黑曜石哨兵",
+			"安諾拉",
+			"古代的石頭看守者",
+			"加加恩·火錘",
+			"格瑞姆洛克",
+			"阿札達斯",
+			"諾甘農圓盤"
+		],
+		"modules": [
+			"卡林多與東部王國",
+			"燃燒的遠征",
+			"巫妖王之怒",
+			"浩劫與重生",
+			"潘達利亞之謎",
+			"德拉諾之霸",
+			"軍臨天下",
+			"決戰艾澤拉斯",
+			"暗影之境",
+			"巨龍崛起",
+			"地心之戰",
+			"至暗之夜"
+		],
+		"plugins": [
+			"職業大廳",
+			"戰場",
+			"地城位置",
+			"戶外團隊",
+			"交通"
+		],
+		"shots": [
+			"瑪拉頓",
+			"卡拉贊",
+			"冰冠城塞",
+			"北裂境飛行路線"
+		]
+	}
+}

@@ -206,7 +206,7 @@ Special thanks to the translators who have contributed their time and to
 players who have reported issues, supplied reference information, and helped
 improve the maps.
 
-Special thanks to **nanderson11** who picked-up Atlas' maintenance in 2024 till 2006 while 
+Special thanks to **nanderson11** who picked up Atlas' maintenance from 2024 to 2026 while 
 Arith was absent. nanderson11 had implemented many bug fixings, enhancements, filling 
 the missing parts in Atlas Shadowlands, and also added Dragonflight, TWW and Midnight contents. 
 

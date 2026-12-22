@@ -1,0 +1,29 @@
+{
+	"title": "Conoce la mazmorra antes de entrar en combate.",
+	"lead": "Atlas lleva al juego mapas detallados y numerados de las mazmorras y bandas de World of Warcraft. Ábrelo, elige un mapa y mira dónde están los jefes, los portales y las salidas.",
+	"get": "Descargar Atlas en CurseForge",
+	"start": "Cómo instalarlo",
+	"hint": "Selecciona una entrada para verla en el mapa.",
+	"alt": "Mapa de Uldaman en Atlas, con números para los jefes y letras para las entradas",
+	"twoTitle": "Atlas necesita al menos un paquete de mapas",
+	"two": "Atlas es el visor y no incluye mapas. Instálalo junto con los paquetes de mapas que quieras. Cada uno se actualiza por separado.",
+	"one": "Instala Atlas",
+	"pick": "Añade tus paquetes de mapas",
+	"packs": "Mazmorras y bandas",
+	"plugins": "Otros mapas",
+	"versions": "La misma descarga de Atlas sirve para Retail, WoW Forever, Mists of Pandaria Classic, Burning Crusade Classic y Classic Era. Los paquetes de mapas varían, así que comprueba la versión del juego en cada página de descarga.",
+	"which": "Ayúdame a elegir",
+	"gallery": "Más foto de satélite que boceto",
+	"galleryText": "Muchos mapas de Atlas se crean con las imágenes del minimapa del propio juego, así que las salas y los pasillos se ven como cuando los recorres.",
+	"giveTitle": "Apoya a Atlas",
+	"give": "Atlas es gratis para todos. Si te resulta útil y quieres devolver algo, puedes apoyar en Patreon el trabajo de Arith en sus addons.",
+	"giveLink": "Apoyar a Arith en Patreon",
+	"legal": "Atlas es un addon gratuito creado por fans. No está afiliado a Blizzard Entertainment ni cuenta con su respaldo. World of Warcraft y Warcraft son marcas comerciales o marcas registradas de Blizzard Entertainment, Inc. en EE. UU. y/o en otros países.",
+	"pluginNotes": [
+		"Mapas de las sedes de clase de Legion",
+		"Mapas de los campos de batalla",
+		"Dónde están las entradas de las mazmorras",
+		"Encuentros de banda al aire libre",
+		"Rutas de vuelo y otros transportes"
+	]
+}

@@ -1,0 +1,29 @@
+{
+	"title": "开打之前，|先看懂副本。",
+	"lead": "Atlas 把魔兽世界的地下城与团队副本地图放进游戏里，每张都有详细编号。打开、选张地图，首领、传送门和出口在哪里一目了然。",
+	"get": "到 CurseForge 下载 Atlas",
+	"start": "安装教程",
+	"hint": "点选项目，就会在地图上标出位置。",
+	"alt": "Atlas 的奥达曼地图，用数字标示首领，用字母标示入口",
+	"twoTitle": "Atlas 需要搭配|至少一个地图包",
+	"two": "Atlas 本身是地图浏览器，不包含地图。请和你需要的地图包一起安装，之后可以分别更新。",
+	"one": "安装 Atlas",
+	"pick": "添加需要的地图包",
+	"packs": "地下城与团队副本",
+	"plugins": "其他地图",
+	"versions": "同一个 Atlas 就能用于正式服、WoW Forever、熊猫人之谜怀旧服、燃烧的远征怀旧服和经典旧世。各地图包支持的版本不同，请在下载页面确认。",
+	"which": "不知道选哪个？",
+	"gallery": "像卫星照片，|不只是示意图",
+	"galleryText": "许多 Atlas 地图取材自游戏自带的小地图图像，房间和通道的样子，就和你走进去时看到的一样。",
+	"giveTitle": "支持 Atlas",
+	"give": "Atlas 对所有人免费。如果它帮到了你，也愿意回馈，可以在 Patreon 上赞助 Arith 的插件开发。",
+	"giveLink": "到 Patreon 赞助 Arith",
+	"legal": "Atlas 是玩家制作的免费插件，与 Blizzard Entertainment 没有隶属或赞助关系。World of Warcraft 和 Warcraft 是 Blizzard Entertainment, Inc. 在美国和/或其他国家的商标或注册商标。",
+	"pluginNotes": [
+		"《军团再临》的职业大厅地图",
+		"战场地图",
+		"各地下城入口的位置",
+		"野外团队战斗",
+		"飞行路线和其他交通路线"
+	]
+}
