@@ -61,15 +61,16 @@ O visitar nuestro foro y dejar un mensaje.
 = Licencia =
 ============
 
-Atlas está publicado bajo GNU General Public License (GPL).
-Puedes encontrar el texto completo de la licencia en: gpl-v2-esES.txt
+Atlas está publicado bajo la GNU General Public License (GPL), versión 2 o (a tu elección)
+cualquier versión posterior.
+Puedes encontrar el texto completo de la licencia en: LICENSE
 
-También incluimos varias traducciones a diferentes idiomas del documento 
-de la licenia GNU GPL en nuestro accesorio para que te sea mas sencillo entenderlo en 
-tu idioma preferido.
 Puedes utilizar este accesorio totalmente gratis. Si quieres puedes hacer una 
 donación, eres bienvenido a hacerlo.
-Puedes distribuir este accesorio sólamente si no cobras a tus usuarios.
+También puedes redistribuir este accesorio según los términos de la GPL. Ten en cuenta que
+la política de desarrollo de accesorios de Blizzard para World of Warcraft exige que los
+accesorios se distribuyan gratis, así que los jugadores deben poder obtenerlo sin coste.
+Esto procede de la política de Blizzard; no es una condición adicional de la licencia.
 Si vas a incluir parte del código, gráficos, o cualquier fichero de este accesorio 
 en tu propio producto(s), por favor escribenos un correo para informarnos, y por 
 favor también incluye los nombres de nuestros miembros del equipo en los créditos del

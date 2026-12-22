@@ -97,5 +97,6 @@ Oder hinterlassen Sie eine Nachricht im Forum.
 = Lizenz =
 ===========
 
-Atlas ist unter der GNU General Public License (GPL) veröffentlicht.
-Für den gesamten Lizenztext siehe: gpl-v2-deDE.txt
+Atlas ist unter der GNU General Public License (GPL), Version 2 oder (nach Ihrer Wahl)
+jeder späteren Version, veröffentlicht.
+Für den gesamten Lizenztext siehe: LICENSE

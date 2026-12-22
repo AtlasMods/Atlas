@@ -136,5 +136,6 @@ le site d'Atlas
 = Licence =
 ===========
 
-Atlas est publié selon les termes de la GNU General Public License (GPL).
-Pour le texte intégral de la licence veuillez lire : gpl-v2-frFR.txt
+Atlas est publié selon les termes de la GNU General Public License (GPL), version 2 ou
+(à votre choix) toute version ultérieure.
+Pour le texte intégral de la licence veuillez lire : LICENSE

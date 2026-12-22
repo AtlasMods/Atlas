@@ -233,6 +233,5 @@ correction.
 
 ## License
 
-Atlas is released under the GNU General Public License V2 (GPL).
-
-See the `LICENSE` file included with the project for the full license text.
+Atlas is released under the GNU General Public License (GPL), version 2 or
+(at your option) any later version. See the `LICENSE` file for the full license text.
