@@ -14,6 +14,9 @@ installed map modules and plugins.
 
 Available content depends on your installed packages and WoW client version.
 
+For installation help, guides, and troubleshooting, visit the
+[Atlas website](https://atlasmods.github.io/).
+
 ## Downloads
 
 Install the addon and compatible map packages through
