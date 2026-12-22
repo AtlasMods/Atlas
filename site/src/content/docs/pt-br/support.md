@@ -23,7 +23,7 @@ O Atlas inclui textos em todos os idiomas do WoW, mas nem todos estão completos
 
 ## Apoie o Atlas
 
-O Atlas é gratuito e vai continuar assim. Se quiser contribuir, você pode [apoiar o Arith no Patreon](https://www.patreon.com/ArithonWoW). Relatos de erros, traduções e correções de mapas ajudam tanto quanto.
+O Atlas é gratuito e vai continuar assim. Se quiser contribuir, você pode [apoiar o Arith no Patreon](https://www.patreon.com/ArithonWoW) ou [doar pelo PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=D76T96LAGKNQQ). Relatos de erros, traduções e correções de mapas ajudam tanto quanto.
 
 ## Outros addons
 

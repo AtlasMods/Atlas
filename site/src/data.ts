@@ -16,6 +16,8 @@ const markers: [string, number, number][] = [
 
 export const ATLAS_URL = `${CF}atlas`;
 export const PATREON_URL = 'https://www.patreon.com/ArithonWoW';
+export const PAYPAL_URL =
+	'https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=D76T96LAGKNQQ';
 
 /**
  * Interface text, one file per locale. A | in a heading marks where a line may break

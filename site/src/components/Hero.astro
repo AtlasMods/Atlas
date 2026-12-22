@@ -5,7 +5,7 @@ import maraudon from '../assets/maps/maraudon.png';
 import karazhan from '../assets/maps/karazhan.png';
 import icecrown from '../assets/maps/icecrown-citadel.png';
 import flight from '../assets/maps/transportation.png';
-import { ATLAS_URL, PATREON_URL, getStrings } from '../data';
+import { ATLAS_URL, PATREON_URL, PAYPAL_URL, getStrings } from '../data';
 
 const { t, n, root, legend, modules, plugins } = getStrings(Astro.locals.starlightRoute.locale);
 const phrases = (s: string) => s.split('|');
@@ -82,7 +82,10 @@ const shots = [maraudon, karazhan, icecrown, flight];
 	<section class="give" aria-labelledby="give">
 		<h2 id="give">{t.giveTitle}</h2>
 		<p>{t.give}</p>
-		<p><a href={PATREON_URL}>{t.giveLink}</a></p>
+		<p class="ways">
+			<a href={PATREON_URL}>{t.giveLink}</a>
+			<a href={PAYPAL_URL}>{t.givePaypal}</a>
+		</p>
 	</section>
 </div>
 

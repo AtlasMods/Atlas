@@ -23,7 +23,7 @@ Atlas에는 WoW가 지원하는 모든 언어의 텍스트가 있지만, 완성�
 
 ## Atlas 후원하기
 
-Atlas는 앞으로도 계속 무료입니다. 힘을 보태고 싶다면 [Patreon에서 Arith를 후원](https://www.patreon.com/ArithonWoW)하실 수 있습니다. 버그 신고, 번역, 지도 수정도 똑같이 큰 도움이 됩니다.
+Atlas는 앞으로도 계속 무료입니다. 힘을 보태고 싶다면 [Patreon에서 Arith를 후원](https://www.patreon.com/ArithonWoW)하거나 [PayPal로 후원](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=D76T96LAGKNQQ)하실 수 있습니다. 버그 신고, 번역, 지도 수정도 똑같이 큰 도움이 됩니다.
 
 ## 다른 애드온
 

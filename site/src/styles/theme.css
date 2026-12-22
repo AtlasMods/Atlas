@@ -145,6 +145,7 @@ html:not(:lang(en)) .home h1 { font-size: clamp(2.25rem, 6vw, 3.2rem); line-heig
 
 .home .give { border-top: 1px solid var(--sl-color-gray-5); }
 .home .give p { margin-top: 0.75rem; max-width: 40rem; }
+.home .give .ways { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
 
 @media (max-width: 49.99rem) {
 	.legend button { padding-block: 0.6rem; }

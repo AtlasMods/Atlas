@@ -23,7 +23,7 @@ description: "Сообщите об ошибке, исправьте карту,
 
 ## Поддержать Atlas
 
-Atlas бесплатен и таким останется. Если хотите помочь, можно [поддержать Arith на Patreon](https://www.patreon.com/ArithonWoW). Сообщения об ошибках, переводы и исправления карт помогают не меньше.
+Atlas бесплатен и таким останется. Если хотите помочь, можно [поддержать Arith на Patreon](https://www.patreon.com/ArithonWoW) или [сделать пожертвование через PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=D76T96LAGKNQQ). Сообщения об ошибках, переводы и исправления карт помогают не меньше.
 
 ## Другие модификации
 

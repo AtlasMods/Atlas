@@ -23,7 +23,7 @@ Atlas 包含魔兽世界支持的所有语言，但各语言和地图包的完�
 
 ## 赞助 Atlas
 
-Atlas 现在免费，以后也一样。如果想出一份力，可以[到 Patreon 赞助 Arith](https://www.patreon.com/ArithonWoW)。反馈问题、协助翻译和修正地图也同样有帮助。
+Atlas 现在免费，以后也一样。如果想出一份力，可以[到 Patreon 赞助 Arith](https://www.patreon.com/ArithonWoW)，或[通过 PayPal 赞助](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=D76T96LAGKNQQ)。反馈问题、协助翻译和修正地图也同样有帮助。
 
 ## 其他作者的插件
 
