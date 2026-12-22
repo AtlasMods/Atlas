@@ -10,6 +10,10 @@
 
 ## Change Log
 
+### Unreleased
+
+- Added the GPLv2 license text as `LICENSE` in the addon root folder
+
 ### v1.55.02 (Dec. 13, 2026)
 
 - Added a reusable `PlayerLocation` module for maps that opt in to displaying the player's current position

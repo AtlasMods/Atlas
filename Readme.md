@@ -235,4 +235,4 @@ correction.
 
 Atlas is released under the GNU General Public License V2 (GPL).
 
-See `gpl-v2-enUS.txt` included with the project for the full license text.
+See the `LICENSE` file included with the project for the full license text.
