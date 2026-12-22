@@ -81,7 +81,7 @@ So you should have below folder after extracted:
 C:\Games\WoW\Interface\Addons\Atlas
 
 If you're having trouble, please visit the Atlas FAQ:
-https://arithmandar.github.io/Atlas/ 
+https://atlasmods.github.io/ 
 
 
 =============
@@ -89,7 +89,7 @@ https://arithmandar.github.io/Atlas/
 =============
 
 The official Atlas website is:
-https://arithmandar.github.io/Atlas/
+https://atlasmods.github.io/
 
 For questions or support, please visit the forums:
 https://github.com/arithmandar/Atlas/discussions

@@ -70,7 +70,7 @@ Der folgende Ordner sollte dann entpackt worden sein:
 C:\Games\WoW\Interface\Addons\Atlas
 
 Sollten Probleme auftreten, schauen Sie in die Atlas FAQ:
-https://arithmandar.github.io/Atlas/
+https://atlasmods.github.io/
 
 
 =============
@@ -78,7 +78,7 @@ https://arithmandar.github.io/Atlas/
 =============
 
 Die offizielle Atlas Webseite:
-https://arithmandar.github.io/Atlas/
+https://atlasmods.github.io/
 
 Für Fragen oder Unterstützung besuchen Sie bitte das Forum:
 https://github.com/arithmandar/Atlas/discussions
