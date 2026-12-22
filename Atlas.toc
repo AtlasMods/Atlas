@@ -41,7 +41,7 @@
 ## X-Category: Map & Minimap
 ## X-Credits: Dan Gilbert, Lothaer, Dynaletik, dubcat (deadca7), Niflheim, Daviesh, Resike, ananhaid, diablohudream, dokcharlie, netaras, eugene.filatov, gonnym, maqjav, mr.kevin.fischer, nihlolino, peter.retzer, s8095324, StingerSoft, yeachan1, anon
 ## X-Date: @project-date-iso@
-## X-License: GPLv2
+## X-License: GPL-2.0-or-later
 ## X-Localizations: enUS, deDE, esES, esMX, frFR, ruRU, zhTW, zhCN, ptBR, koKR
 ## X-Website: https://www.curseforge.com/wow/addons/atlas
 ## X-Curse-Project-ID: 301

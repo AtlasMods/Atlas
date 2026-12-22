@@ -125,5 +125,5 @@ http://www.atlasmod.com/phpBB3/
 = 许可 =
 ========
 
-Atlas 遵循 GNU 通用公共许可证（GPL）发布。
-有关该许可的详细信息请查看：gpl-v2-zhCN.txt
+Atlas 遵循 GNU 通用公共许可证（GPL）第 2 版或（由您选择）任何更新版本发布。
+有关该许可的详细信息请查看：LICENSE

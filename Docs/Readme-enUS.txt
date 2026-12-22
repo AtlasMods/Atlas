@@ -117,15 +117,16 @@ Or visit our forum and leave your message.
 = License =
 ===========
 
-Atlas is released under the GNU General Public License (GPL).
-For the full license text please see: gpl-v2-enUS.txt
+Atlas is released under the GNU General Public License (GPL), version 2 or
+(at your option) any later version.
+For the full license text please see: LICENSE
 
-We also included several languages' translation of GNU GPL license document in 
-our addon, so that you will be easier to understand it in your preferred 
-language. 
 You can use this addon without any charge. If you would like to make some 
 donation, you are welcome to do so.
-You can also distribute this addon but only with no charge to your users. 
+You can also redistribute this addon under the terms of the GPL. Please note that
+Blizzard's World of Warcraft UI Add-On Development Policy requires add-ons to be
+distributed free of charge, so players must be able to get this addon for free.
+This comes from Blizzard's policy; it is not an additional term of the license.
 If you are going to include part of the codes, graphics, or any file(s) from 
 this addon in your own product(s), please write us an email to inform us, and 
 please also to include our team members¡¦ name as part of your product credits.
