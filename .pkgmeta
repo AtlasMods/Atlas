@@ -50,6 +50,7 @@ externals:
 
 ignore:
     - Images/PSD
+    - site
     - Annotations.lua
     - tests
     - Docs/CurseForge-Project.md
