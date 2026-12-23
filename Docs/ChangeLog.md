@@ -10,7 +10,7 @@
 
 ## Change Log
 
-### Unreleased
+### v1.55.03 (Dec. 23, 2026)
 
 - Added the GPLv2 license text as `LICENSE` in the addon root folder
 - The license is now stated consistently as GPL version 2 or any later version (GPL-2.0-or-later)
