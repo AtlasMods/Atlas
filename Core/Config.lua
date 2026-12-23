@@ -68,8 +68,16 @@ local function getAboutPanel()
 					type = "group",
 					name = L["About"],
 					args = {
-						description = {
+						logo = {
 							order = 10,
+							type = "description",
+							name = "",
+							image = "Interface\\AddOns\\Atlas\\Images\\Atlas_S",
+							imageWidth = 64,
+							imageHeight = 64,
+						},
+						description = {
+							order = 11,
 							type = "description",
 							name = addon.Notes,
 							width = "full",
