@@ -237,6 +237,13 @@ L["Options"] = "Optionen"
 L["Addon Info"] = "Addon-Info"
 L["CREDITS"] = "Mitwirkende"
 L["CREDIT_DESC"] = "Besonderer Dank gilt den folgenden Mitwirkenden, einschließlich unserer früheren Autoren, Übersetzer, Künstler und aller weiteren Unterstützer."
+L["EXT_RES"] = "Externe Ressourcen"
+L["GITHUB"] = "GitHub"
+L["GITHUB_DESC"] = "Atlas' Quellcode"
+L["ISSUE_TRACKER"] = "Fehlerbericht"
+L["ISSUE_TRACKER_DESC"] = "Bitte melde Fehler, Verbesserungsvorschläge oder Fragen hier:"
+L["WEBSITE"] = "Website"
+L["WEBSITE_DESC"] = "Besuche die Atlas-Website für Installationshilfe, Anleitungen und zur Fehlerbehebung"
 
 --************************************************
 -- Zone Names, Acronyms, and Common Strings

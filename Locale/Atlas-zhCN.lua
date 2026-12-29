@@ -232,6 +232,13 @@ L["Options"] = "选项"
 L["Addon Info"] = "插件信息"
 L["CREDITS"] = "鸣谢"
 L["CREDIT_DESC"] = "特别感谢以下贡献者，包括我们以前的作者、翻译人员、艺术家以及所有其他支持者。"
+L["EXT_RES"] = "外部资源"
+L["GITHUB"] = "GitHub"
+L["GITHUB_DESC"] = "Atlas 的源代码"
+L["ISSUE_TRACKER"] = "问题追踪器"
+L["ISSUE_TRACKER_DESC"] = "请在此报告错误、改进建议或问题："
+L["WEBSITE"] = "网站"
+L["WEBSITE_DESC"] = "如需安装帮助、指南和故障排查，请访问 Atlas 网站"
 
 --************************************************
 -- Zone Names, Acronyms, and Common Strings

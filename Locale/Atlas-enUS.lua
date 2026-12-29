@@ -233,6 +233,13 @@ if L then
 	L["Addon Info"] = "Addon Info"
 	L["CREDITS"] = "Credits"
 	L["CREDIT_DESC"] = "Special thanks for the following contributors including our formal authors, translators, artists, and all other supporters."
+	L["EXT_RES"] = "External Resource"
+	L["GITHUB"] = "GitHub"
+	L["GITHUB_DESC"] = "Atlas' source code"
+	L["ISSUE_TRACKER"] = "Issue Tracker"
+	L["ISSUE_TRACKER_DESC"] = "Please report bugs, enhancement suggestions or questions here:"
+	L["WEBSITE"] = "Website"
+	L["WEBSITE_DESC"] = "For installation help, guides, and troubleshooting, visit the Atlas website"
 
 	--************************************************
 	-- Zone Names, Acronyms, and Common Strings
