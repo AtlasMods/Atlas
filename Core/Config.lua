@@ -71,10 +71,7 @@ local function getAboutPanel()
 						logo = {
 							order = 10,
 							type = "description",
-							name = "",
-							image = "Interface\\AddOns\\Atlas\\Images\\Atlas_S",
-							imageWidth = 64,
-							imageHeight = 64,
+							name = "|T" .. private.constants.logo .. ":64:64|t",
 						},
 						description = {
 							order = 11,
@@ -160,7 +157,45 @@ local function getAboutPanel()
 											width = "full",
 										},
 									},
-								}
+								},
+								resource = {
+									order = 25,
+									type = "group",
+									name = L["EXT_RES"],
+									width = "full",
+									args = {
+										github = {
+											order = 1,
+											type = "input",
+											name = L["GITHUB"],
+											width = "full",
+											desc = L["GITHUB_DESC"],
+											get = function()
+												return private.constants.source
+											end,
+										},
+										issueTracker = {
+											order = 2,
+											type = "input",
+											name = L["ISSUE_TRACKER"],
+											width = "full",
+											desc = L["ISSUE_TRACKER_DESC"],
+											get = function()
+												return private.constants.issueTracker
+											end,
+										},
+										website = {
+											order = 3,
+											type = "input",
+											name = L["WEBSITE"],
+											width = "full",
+											desc = L["WEBSITE_DESC"],
+											get = function()
+												return private.constants.website
+											end,
+										}
+									},
+								},
 							},
 						},
 					},

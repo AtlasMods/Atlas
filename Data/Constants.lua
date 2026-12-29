@@ -111,57 +111,6 @@ if Client.isRetail or Client.isForever then
 	ATLAS_USES_MAINLINE_API = true
 end
 
--- colors
-constants.colors = {
-	labels = {
-		BLUE = "|cff6666ff", -- usually for informational text like entrance, connection
-		CYAN = "|cff00ffff",
-		GREN = "|cff66cc33", -- NPCs
-		GREY = "|cff999999",
-		LGRE = "|cffc0b8a8", -- for zone name
-		LBLU = "|cff33cccc",
-		_RED = "|cffcc3333",
-		ORNG = "|cffcc9933", -- usually used for reputation related
-		PINK = "|cffcc33cc",
-		PURP = "|cff9900ff", -- taxi / transportation nodes
-		WHIT = "|cffffffff", -- encounters
-		YLOW = "|cffcccc33",
-		ALAN = "|cff7babe0", -- Alliance's taxi node
-		HRDE = "|cffda6955", -- Horde's taxi node
-		NUTL = "|cfffee570", -- Nutral taxi node
-		INDENT = "      ",
-        BULLET = " - ",
-	},
-	classes = {
-		["HUNTER"] 	= "|cffabd473",
-		["WARLOCK"] 	= "|cff8788ee",
-		["PRIEST"] 	= "|cffffffff",
-		["PALADIN"] 	= "|cfff58cba",
-		["MAGE"] 	= "|cff3fc7eb",
-		["ROGUE"] 	= "|cfffff569",
-		["DRUID"] 	= "|cffff7d0a",
-		["SHAMAN"] 	= "|cff0070de",
-		["WARRIOR"] 	= "|cffc79c6e",
-		["DEATHKNIGHT"]	= "|cffc41f3b",
-		["MONK"] 	= "|cff00ff96",
-		["DEMONHUNTER"]	= "|cffa330c9",
-	},
-}
-
--- Lock button texture
-constants.LockButtonTex = {
-	LockUp = "Interface\\AddOns\\Atlas\\Images\\LockButton-Locked-Up",
-	LockDown = "Interface\\AddOns\\Atlas\\Images\\LockButton-Locked-Down",
-	UnLockUp = "Interface\\AddOns\\Atlas\\Images\\LockButton-Unlocked-Up",
-	UnLockDown = "Interface\\AddOns\\Atlas\\Images\\LockButton-Unlocked-Down"
-}
-
-constants.dungeonIcon = {
-	heroic = " |TInterface\\EncounterJournal\\UI-EJ-HeroicTextIcon:0:0|t",
-	mythic = " |TInterface\\AddOns\\Atlas\\Images\\UI-EJ-MythicTextIcon:0:0|t",
-	dungeon = "|TInterface\\MINIMAP\\Dungeon:0:0|t",
-	raid = "|TInterface\\MINIMAP\\Raid:0:0|t",
-}
 -- Only update this version number when the options have been revised and a force update is needed.
 ATLAS_OLDEST_VERSION_SAME_SETTINGS = "1.24.00" 
 
@@ -435,3 +384,60 @@ constants.events = {
 	"ADDON_LOADED",
 	"GET_ITEM_INFO_RECEIVED",
 }
+
+-- colors
+constants.colors = {
+	labels = {
+		BLUE = "|cff6666ff", -- usually for informational text like entrance, connection
+		CYAN = "|cff00ffff",
+		GREN = "|cff66cc33", -- NPCs
+		GREY = "|cff999999",
+		LGRE = "|cffc0b8a8", -- for zone name
+		LBLU = "|cff33cccc",
+		_RED = "|cffcc3333",
+		ORNG = "|cffcc9933", -- usually used for reputation related
+		PINK = "|cffcc33cc",
+		PURP = "|cff9900ff", -- taxi / transportation nodes
+		WHIT = "|cffffffff", -- encounters
+		YLOW = "|cffcccc33",
+		ALAN = "|cff7babe0", -- Alliance's taxi node
+		HRDE = "|cffda6955", -- Horde's taxi node
+		NUTL = "|cfffee570", -- Nutral taxi node
+		INDENT = "      ",
+        BULLET = " - ",
+	},
+	classes = {
+		["HUNTER"] 	= "|cffabd473",
+		["WARLOCK"] 	= "|cff8788ee",
+		["PRIEST"] 	= "|cffffffff",
+		["PALADIN"] 	= "|cfff58cba",
+		["MAGE"] 	= "|cff3fc7eb",
+		["ROGUE"] 	= "|cfffff569",
+		["DRUID"] 	= "|cffff7d0a",
+		["SHAMAN"] 	= "|cff0070de",
+		["WARRIOR"] 	= "|cffc79c6e",
+		["DEATHKNIGHT"]	= "|cffc41f3b",
+		["MONK"] 	= "|cff00ff96",
+		["DEMONHUNTER"]	= "|cffa330c9",
+	},
+}
+
+-- Lock button texture
+constants.LockButtonTex = {
+	LockUp = "Interface\\AddOns\\Atlas\\Images\\LockButton-Locked-Up",
+	LockDown = "Interface\\AddOns\\Atlas\\Images\\LockButton-Locked-Down",
+	UnLockUp = "Interface\\AddOns\\Atlas\\Images\\LockButton-Unlocked-Up",
+	UnLockDown = "Interface\\AddOns\\Atlas\\Images\\LockButton-Unlocked-Down"
+}
+
+constants.dungeonIcon = {
+	heroic = " |TInterface\\EncounterJournal\\UI-EJ-HeroicTextIcon:0:0|t",
+	mythic = " |TInterface\\AddOns\\Atlas\\Images\\UI-EJ-MythicTextIcon:0:0|t",
+	dungeon = "|TInterface\\MINIMAP\\Dungeon:0:0|t",
+	raid = "|TInterface\\MINIMAP\\Raid:0:0|t",
+}
+
+constants.logo = "Interface\\AddOns\\Atlas\\Images\\Atlas_S"
+constants.source = "https://github.com/AtlasMods/Atlas"
+constants.issueTracker = "https://github.com/AtlasMods/Atlas/issues"
+constants.website = "https://atlasmods.github.io/"

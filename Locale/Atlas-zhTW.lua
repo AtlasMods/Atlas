@@ -230,6 +230,13 @@ if L then
 	L["Addon Info"] = "插件資訊"
 	L["CREDITS"] = "鳴謝"
 	L["CREDIT_DESC"] = "特別感謝以下貢獻者，包括我們先前的作者、翻譯人員、美術人員及所有其他支持者。"
+	L["EXT_RES"] = "外部資源"
+	L["GITHUB"] = "GitHub"
+	L["GITHUB_DESC"] = "Atlas 的原始碼"
+	L["ISSUE_TRACKER"] = "問題追蹤器"
+	L["ISSUE_TRACKER_DESC"] = "請在此回報錯誤、改進建議或問題："
+	L["WEBSITE"] = "網站"
+	L["WEBSITE_DESC"] = "如需安裝說明、指南或疑難排解，請造訪 Atlas 網站"
 
 	--************************************************
 	-- Zone Names, Acronyms, and Common Strings

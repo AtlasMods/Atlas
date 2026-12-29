@@ -10,10 +10,11 @@
 
 ## Change Log
 
-### unrelease
+### v1.55.04 (Dec. 30, 2026)
 
 - Add logo to option panel
-- Move revision history to separate file named "RevisionHistory.md"
+- Add external info in option panel's About section
+- Move full revision history to separate file named "RevisionHistory.md"
 
 ## Revision History
 

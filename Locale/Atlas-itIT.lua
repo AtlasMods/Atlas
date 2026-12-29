@@ -62,6 +62,13 @@ L["Options"] = "Opzioni"
 L["Addon Info"] = "Informazioni sull'addon"
 L["CREDITS"] = "Riconoscimenti"
 L["CREDIT_DESC"] = "Un ringraziamento speciale ai seguenti collaboratori, inclusi i nostri precedenti autori, traduttori, artisti e tutti gli altri sostenitori."
+L["EXT_RES"] = "Risorse esterne"
+L["GITHUB"] = "GitHub"
+L["GITHUB_DESC"] = "Codice sorgente di Atlas"
+L["ISSUE_TRACKER"] = "Segnalazioni"
+L["ISSUE_TRACKER_DESC"] = "Segnalate bug, suggerimenti per miglioramenti o domande qui:"
+L["WEBSITE"] = "Sito web"
+L["WEBSITE_DESC"] = "Per assistenza sull'installazione, guide e risoluzione dei problemi, visita il sito web di Atlas"
 
 L["Item: "] = "Oggetto: "
 

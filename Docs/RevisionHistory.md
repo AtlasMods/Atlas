@@ -10,6 +10,12 @@
 
 ## Change Log
 
+### v1.55.04 (Dec. 30, 2026)
+
+- Add logo to option panel
+- Add external info in option panel's About section
+- Move full revision history to separate file named "RevisionHistory.md"
+
 ### v1.55.03 (Dec. 23, 2026)
 
 - Added the GPLv2 license text as `LICENSE` in the addon root folder
